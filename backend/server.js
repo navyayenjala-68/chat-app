@@ -20,7 +20,7 @@ dotenv.config();
 const app = express();
 
 const allowedOrigins = (
-  process.env.CLIENT_URL || "http://localhost:5173"
+  process.env.CLIENT_URL || "https://chat-app-rho-five-70.vercel.app"
 )
   .split(",")
   .map((origin) => origin.trim());
